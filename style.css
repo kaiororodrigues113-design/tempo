@@ -1,0 +1,33 @@
+body{
+    background-image: url("Assistir\ Jornal\ Nacional\ -\ Jornal\ Nacional_\ abertura\ a\ partir\ de\ 2017\ online\ _\ Globoplay.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+
+}
+
+.weather-app {
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    padding: 20px 30px;
+    max-width: 350px;
+    margin: 50px auto;
+}
+.weather-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.weather-result {
+    color: #333;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+}
+.weather-result .temperatura {
+    font-size: 3.5rem;
+    font-weight: bold;
+}
